@@ -1,0 +1,11 @@
+.cache/
+odb_viewer.log
+__pycache__/
+
+# Build artifacts
+dist/
+build/
+*.spec
+.venv_build/
+_fix_*.py
+_test_*.png
